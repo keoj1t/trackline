@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.next-*/
+out/
+build/
+coverage/
+.DS_Store
+*.tsbuildinfo
+.data/
+.env
+.env.local
+.env.*.local
+supabase/trackline-dump.sql
+supabase/trackline-public.sql
